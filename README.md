@@ -2,7 +2,7 @@
 
 An AI engineer who loves designing and building AI products. These days I'm figuring out how voice, text, and visuals can come together to make software in a better way.
 
-Progress so far: [Umi](https://github.com/Adityalingwal/umi), a personal voice assistant for your Mac.
+Progress so far: [Umi](https://github.com/Adityalingwal/umi), a personal voice assistant for Mac.
 
 Open to AI engineer roles.
 
@@ -10,7 +10,7 @@ Open to AI engineer roles.
 
 **Voice**
 
-- [Umi](https://github.com/Adityalingwal/umi): A personal voice assistant for your Mac. Ask about anything on your screen, and it explains with voice, pointers, and drawings.
+- [Umi](https://github.com/Adityalingwal/umi): A personal voice assistant for Mac. Ask about anything on your screen, and it explains with voice, pointers, and drawings.
 - [StayFree](https://github.com/Adityalingwal/Stayfree): Offline dictation for Mac. Hold a key, speak in English or Hinglish, and the text lands in the app you're using in 200–300 ms. It runs on an 80 MB on-device model, 2–4x faster than the cloud API it replaced.
 - [Dictation formatter](https://github.com/Adityalingwal/fine-tuning-llama-3.1-dictation-formatter): Fine-tuned Llama 3.1 8B with LoRA to turn raw English and Hinglish dictation into clean, formatted text. The repo shares the full evaluation, including where it fell short.
 
